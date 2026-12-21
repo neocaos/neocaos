@@ -11,9 +11,10 @@ I'm a geospatial software engineer growing into tech lead roles. I design and de
 
 | Project | What it is | Tech |
 |---|---|---|
-| **[geoform](https://github.com/neocaos/geoform)** | Terraform provider and declarative CLI for **GeoServer**. Manage workspaces, PostGIS / GeoPackage / Shapefile stores, layers, styles and SQL views as code, with plan, drift detection and import. Includes an offline SLD linter. | Go |
-| **[SafeCanyons](https://safecanyons.com)** | Geospatial safety platform for canyoneering and alpine activity: offline maps, canyon topographies and a dead-man-switch safety check-in. MVP focused on Sierra de Guara (Huesca). | Python · FastAPI · PostGIS · Vue 3 · MapLibre · GCP |
-| **open-antback** | Open protocol for opportunistic geolocation over a low-power BLE mesh with store-and-forward delivery, for places with no coverage. Spec in draft; Android, iOS and server implementations in progress. | BLE · Android · iOS |
+| **[geoform](https://geoform-io.github.io/geoform-io/)** | Terraform provider and declarative CLI for **GeoServer**. Manage workspaces, PostGIS / GeoPackage / Shapefile stores, layers, styles and SQL views as code, with plan, drift detection and import. Includes an offline SLD linter. · [Code](https://github.com/geoform-io/terraform-provider-geoserver) | Go · Terraform |
+| **[Spatialdeck](https://spatialdeck.github.io/spatialdeck/)** | Open source platform that turns geospatial datasets into **H3** hex cells and serves them as map layers: H3 tiles for deck.gl, vector tiles for MapLibre and QGIS, and GeoParquet / CSV downloads. · [Code](https://github.com/spatialdeck/spatialdeck) | Python · ClickHouse · H3 · deck.gl |
+| **[SafeCanyons](https://safecanyons-landing-staging.web.app/)** | Geospatial safety platform for canyoneering and alpine activity: offline maps, canyon topographies and a dead-man-switch safety check-in. MVP focused on Sierra de Guara (Huesca). | Python · FastAPI · PostGIS · Vue 3 · MapLibre · GCP |
+| **[open-antback](https://open-antback.github.io/open-antback/)** | Open protocol for opportunistic geolocation over a low-power BLE mesh with store-and-forward delivery, for places with no coverage. Spec in draft; Android, iOS and server implementations in progress. · [Code](https://github.com/open-antback/open-antback) | BLE · Android · iOS |
 
 ## 📦 Other public work
 
