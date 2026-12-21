@@ -23,11 +23,11 @@ I'm a geospatial software engineer growing into tech lead roles. I design and de
 
 ## 💼 Experience
 
-- **Technosylva** · Senior Backend Developer · 2024 – present. Geospatial backend services (Python, .NET), REST APIs and Docker microservices, ETL pipelines, SQL Server performance tuning and ArcGIS JS apps.
-- **Tracasa Global** · GIS Analyst · 2024
-- **CARTO** · Support Team Lead · 2023 – 2024
-- **Hiberus** · Geospatial Tech Lead · 2021 – 2023. Led a team for a public transport client (C#, Python, PL/SQL, .NET Core APIs) and coordinated the geospatial domain: PoCs, tenders and partnerships.
-- **Proqio** · GIS Lead · 2022 – 2023. GIS consultancy, geospatial ETLs, data modelling and ArcGIS JS 4.x frontend.
+- **Technosylva** (@technosylva-US) · Senior Backend Developer · 2024 – present. Geospatial backend services (Python, .NET), REST APIs and Docker microservices, ETL pipelines, SQL Server performance tuning and ArcGIS JS apps.
+- **Tracasa Global** (@tracasa) · GIS Analyst · 2024
+- **CARTO** (@CartoDB) · Support Team Lead · 2023 – 2024
+- **Hiberus** (@Hiberus-corp) · Geospatial Tech Lead · 2021 – 2023. Led a team for a public transport client (C#, Python, PL/SQL, .NET Core APIs) and coordinated the geospatial domain: PoCs, tenders and partnerships.
+- **Proqio** (@Proqio) · GIS Lead · 2022 – 2023. GIS consultancy, geospatial ETLs, data modelling and ArcGIS JS 4.x frontend.
 - **Astara Connect** · Full Stack Developer · 2021. SaaS platform, Kafka/Avro integrations, AWS CI/CD.
 - **Minsait** · Backend GIS Developer · 2017 – 2021. Core GIS rollout at a Spanish electric utility (Hexagon Intergraph), C# batch processes and PL/SQL.
 
