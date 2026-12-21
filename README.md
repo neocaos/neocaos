@@ -46,4 +46,4 @@ I'm a geospatial software engineer growing into tech lead roles. I design and de
 
 ## 📫 Find me
 
-[SafeCanyons](https://safecanyons-landing-staging.web.app/) · [hello@safecanyons.com](mailto:hello@safecanyons.com) · [LinkedIn](https://www.linkedin.com/in/jrivases/)
+[SafeCanyons](https://safecanyons-landing-staging.web.app/) · [open-antback](https://open-antback.github.io/open-antback/) · [hello@safecanyons.com](mailto:hello@safecanyons.com) · [LinkedIn](https://www.linkedin.com/in/jrivases/)
