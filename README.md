@@ -1,17 +1,48 @@
-### Hi, I'm Javi 👋
+# Hi, I'm Javi 👋
 
-GIS developer from Zaragoza, Spain 🗺️. I build geospatial platforms end to end: spatial databases, map servers, APIs and web maps. Currently at **Hiberus**.
+**Geospatial Tech Lead · Backend Architecture · Product Mindset** 🗺️
+Based in **Zaragoza, Spain**. Senior Backend Developer at **Technosylva**.
 
-#### 🔭 What I'm working on
+I'm a geospatial software engineer growing into tech lead roles. I design and deliver end-to-end geospatial solutions: data pipelines, spatial databases, APIs, microservices and web maps. I care about solving real user problems, so I like to weigh architecture, scalability and delivery time against what the product actually needs. I also mentor teammates, and I love all things geospatial 💘
 
-- **[geoform](https://github.com/neocaos/geoform)** · A Terraform provider and declarative CLI for **GeoServer**: manage workspaces, PostGIS/GeoPackage/Shapefile stores, layers, styles and SQL views as code, with plan, drift detection and import. Includes an offline SLD linter. *(Go)*
-- **[SafeCanyons](https://safecanyons.com)** · A geospatial safety platform for canyoneering and alpine activity: offline maps, canyon topographies and a dead-man-switch safety check-in. MVP focused on Sierra de Guara (Huesca). *(Python · FastAPI · PostGIS · Vue 3 · MapLibre · GCP)*
-- **open-antback** · An open protocol for opportunistic geolocation over a low-power BLE mesh with store-and-forward delivery, for places with no coverage. Spec in draft, with Android, iOS and server implementations in progress.
+---
 
-#### 🧰 Stack
+## 🔭 What I'm working on
 
-`PostGIS` · `GeoServer` · `OpenLayers` · `MapLibre` · `ESRI ArcGIS JS` · `geopandas` · `Python` · `FastAPI` · `Go` · `Terraform` · `C#` · `Oracle` · `Vue` · `Nuxt` · `Angular` · `Docker` · `GCP` · `AWS`
+| Project | What it is | Tech |
+|---|---|---|
+| **[geoform](https://github.com/neocaos/geoform)** | Terraform provider and declarative CLI for **GeoServer**. Manage workspaces, PostGIS / GeoPackage / Shapefile stores, layers, styles and SQL views as code, with plan, drift detection and import. Includes an offline SLD linter. | Go |
+| **[SafeCanyons](https://safecanyons.com)** | Geospatial safety platform for canyoneering and alpine activity: offline maps, canyon topographies and a dead-man-switch safety check-in. MVP focused on Sierra de Guara (Huesca). | Python · FastAPI · PostGIS · Vue 3 · MapLibre · GCP |
+| **open-antback** | Open protocol for opportunistic geolocation over a low-power BLE mesh with store-and-forward delivery, for places with no coverage. Spec in draft; Android, iOS and server implementations in progress. | BLE · Android · iOS |
 
-#### 📫 Find me
+## 📦 Other public work
+
+- **[gsascode](https://github.com/neocaos/gsascode)** · Infrastructure as code for GeoServer. *Python · Docker*
+- **[arcgis_tests](https://github.com/neocaos/arcgis_tests)** · Experiments with ArcGIS features for a client project.
+
+## 💼 Experience
+
+- **Technosylva** · Senior Backend Developer · 2024 – present. Geospatial backend services (Python, .NET), REST APIs and Docker microservices, ETL pipelines, SQL Server performance tuning and ArcGIS JS apps.
+- **Tracasa Global** · GIS Analyst · 2024
+- **CARTO** · Support Team Lead · 2023 – 2024
+- **Hiberus** · Geospatial Tech Lead · 2021 – 2023. Led a team for a public transport client (C#, Python, PL/SQL, .NET Core APIs) and coordinated the geospatial domain: PoCs, tenders and partnerships.
+- **Proqio** · GIS Lead · 2022 – 2023. GIS consultancy, geospatial ETLs, data modelling and ArcGIS JS 4.x frontend.
+- **Astara Connect** · Full Stack Developer · 2021. SaaS platform, Kafka/Avro integrations, AWS CI/CD.
+- **Minsait** · Backend GIS Developer · 2017 – 2021. Core GIS rollout at a Spanish electric utility (Hexagon Intergraph), C# batch processes and PL/SQL.
+
+## 🎓 Education
+
+- Master GIS ESRI · UCAM (2019 – 2021)
+- BSc Geology · Universidad de Zaragoza (2011 – 2017)
+
+## 🧰 Stack
+
+**Geo:** `PostGIS` · `GeoServer` · `ArcGIS SDK for JavaScript` · `OpenLayers` · `Leaflet` · `MapLibre` · `geopandas`
+**Backend:** `Python` · `FastAPI` · `.NET / C#` · `Go` · `REST APIs` · `Docker microservices`
+**Data:** `PostGIS` · `SQL Server` · `Oracle` · `BigQuery` · `ETL pipelines`
+**Frontend:** `Vue` · `Nuxt` · `Angular`
+**Infra:** `Terraform` · `Docker` · `GCP` · `AWS`
+
+## 📫 Find me
 
 [safecanyons.com](https://safecanyons.com) · [LinkedIn](https://www.linkedin.com/in/jrivases/)
