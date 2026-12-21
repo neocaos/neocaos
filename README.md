@@ -14,4 +14,4 @@ GIS developer from Zaragoza, Spain 🗺️. I build geospatial platforms end to 
 
 #### 📫 Find me
 
-[safecanyons.com](https://safecanyons.com)
+[safecanyons.com](https://safecanyons.com) · [LinkedIn](https://www.linkedin.com/in/jrivases/)
